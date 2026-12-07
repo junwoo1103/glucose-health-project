@@ -2,11 +2,11 @@
   "school": "양천고등학교",
   "schoolCode": "7010209",
   "officeCode": "B10",
-  "updated_at": "2026-12-06T11:15:43+09:00",
+  "updated_at": "2026-12-07T11:27:36+09:00",
   "mode": "authenticated-open-api",
   "range": {
-    "from": "2026-11-22",
-    "to": "2027-02-04"
+    "from": "2026-11-23",
+    "to": "2027-02-05"
   },
   "meals": {
     "2026-08-13": {
